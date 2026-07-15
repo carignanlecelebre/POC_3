@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="b999fc0c836b3e1077469cb6feaad374" label="Markets" max_length="40" name="x_982322_systme_de_sn_dealer_mgmt_markets" type="collection">
+        <element label="Internal Business Location" max_length="32" name="u_internal_business_location" reference="sn_csm_business_location_internal" reference_qual="subtype=market^EQ" reference_qual_condition="subtype=market^EQ" type="reference"/>
+        <element label="Name" max_length="40" name="u_name" type="string"/>
+        <element choice="1" label="Market Type" max_length="40" name="u_market_type" type="choice">
+            <choice/>
+        </element>
+        <element default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="10" name="u_number" type="string"/>
+        <index name="index">
+            <element name="u_internal_business_location"/>
+        </index>
+    </element>
+</database>

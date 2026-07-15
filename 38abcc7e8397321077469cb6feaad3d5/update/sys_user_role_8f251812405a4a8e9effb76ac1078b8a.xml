@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>false</can_delegate>
+        <description>Rôle pour les réparateurs agréés qui soumettent des demandes de réparation</description>
+        <elevated_privilege>false</elevated_privilege>
+        <encryption_context/>
+        <federated_id>Nvoqs2S+YJquc2GIIAh4FRe9ULhYqdZSVlLzao/u16w=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_982322_systme_de.reparateur_agree</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>reparateur_agree</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-01 20:29:24</sys_created_on>
+        <sys_id>8f251812405a4a8e9effb76ac1078b8a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_982322_systme_de.reparateur_agree</sys_name>
+        <sys_package display_value="Systme De Gestion de tickets" source="x_982322_systme_de">38abcc7e8397321077469cb6feaad3d5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Systme De Gestion de tickets">38abcc7e8397321077469cb6feaad3d5</sys_scope>
+        <sys_update_name>sys_user_role_8f251812405a4a8e9effb76ac1078b8a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-01 20:29:24</sys_updated_on>
+    </sys_user_role>
+</record_update>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="marque" table="x_982322_systme_de_demande_reparation" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>marque</element>
+            <name>x_982322_systme_de_demande_reparation</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-01 20:29:24</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>marque</sys_name>
+            <sys_package display_value="Systme De Gestion de tickets" source="x_982322_systme_de">38abcc7e8397321077469cb6feaad3d5</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Systme De Gestion de tickets">38abcc7e8397321077469cb6feaad3d5</sys_scope>
+            <sys_update_name>sys_choice_x_982322_systme_de_demande_reparation_marque</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-01 20:29:24</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>marque</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Peugeot</label>
+            <language>en</language>
+            <name>x_982322_systme_de_demande_reparation</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-01 20:29:24</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-01 20:29:24</sys_updated_on>
+            <value>peugeot</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>marque</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Citroën</label>
+            <language>en</language>
+            <name>x_982322_systme_de_demande_reparation</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-01 20:29:24</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-01 20:29:24</sys_updated_on>
+            <value>citroen</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>marque</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Autre</label>
+            <language>en</language>
+            <name>x_982322_systme_de_demande_reparation</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-01 20:29:24</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-01 20:29:24</sys_updated_on>
+            <value>autre</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[import { gs, GlideRecord } from '@servicenow/glide'
+
+/**
+ * Fonction d'assignation automatique basée sur la marque et le type de moteur
+ * @param {GlideRecord} current - L'enregistrement actuel
+ * @param {GlideRecord} previous - L'enregistrement précédent (si applicable)
+ */
+export function assignerDemandeReparation(current, previous) {
+    // Récupérer les valeurs de la marque et du moteur
+    const marque = current.getValue('marque')
+    const moteur = current.getValue('moteur')
+    
+    let fileAssignation = ''
+    let groupeAssignation = ''
+    
+    // Assignation de la file basée sur la marque
+    switch (marque) {
+        case 'peugeot':
+            fileAssignation = 'Gamme Peugeot'
+            break
+        case 'citroen':
+            fileAssignation = 'Gamme Citroën'
+            break
+        case 'autre':
+        default:
+            fileAssignation = 'Gamme Autre'
+            break
+    }
+    
+    // Assignation du groupe basée sur le type de moteur
+    switch (moteur) {
+        case 'moteur_a':
+            groupeAssignation = 'Moteur_A'
+            break
+        case 'moteur_b':
+            groupeAssignation = 'Moteur_B'
+            break
+        default:
+            groupeAssignation = 'Moteur_A' // Groupe par défaut
+            break
+    }
+    
+    // Mise à jour des champs d'assignation
+    current.setValue('file_assignation', fileAssignation)
+    current.setValue('groupe_assignation', groupeAssignation)
+    
+    // Log de l'assignation
+    gs.addInfoMessage(`Demande assignée à la file "${fileAssignation}" et au groupe "${groupeAssignation}"`)
+    
+    // Optionnel: assigner automatiquement le ticket au groupe correspondant
+    // Note: Cela nécessiterait que les groupes existent dans la table sys_user_group
+    try {
+        const gr = new GlideRecord('sys_user_group')
+        if (gr.get('name', groupeAssignation)) {
+            current.setValue('assignment_group', gr.getUniqueValue())
+        }
+    } catch (e) {
+        gs.warn(`Impossible d'assigner au groupe ${groupeAssignation}: ${e.message}`)
+    }
+}]]></content>
+        <external_source>false</external_source>
+        <path>x_982322_systme_de/x-982322-systme-de-ge/1.0.0/src/server/assignation-reparation.js</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-01 20:29:24</sys_created_on>
+        <sys_id>f36de620dade463c94ae1931ab3615fe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_982322_systme_de/x-982322-systme-de-ge/1.0.0/src/server/assignation-reparation.js</sys_name>
+        <sys_package display_value="Systme De Gestion de tickets" source="x_982322_systme_de">38abcc7e8397321077469cb6feaad3d5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Systme De Gestion de tickets">38abcc7e8397321077469cb6feaad3d5</sys_scope>
+        <sys_update_name>sys_module_f36de620dade463c94ae1931ab3615fe</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-01 20:29:24</sys_updated_on>
+    </sys_module>
+</record_update>

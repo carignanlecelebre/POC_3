@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_view">
+    <sys_ui_view action="INSERT_OR_UPDATE">
+        <group/>
+        <hidden>false</hidden>
+        <name>Stellantis_Brand</name>
+        <roles/>
+        <sys_class_name>sys_ui_view</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 06:50:54</sys_created_on>
+        <sys_id>19f83977835fba1077469cb6feaad372</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Stellantis Brand</sys_name>
+        <sys_package display_value="Systme De Gestion de tickets" source="x_982322_systme_de">38abcc7e8397321077469cb6feaad3d5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Systme De Gestion de tickets">38abcc7e8397321077469cb6feaad3d5</sys_scope>
+        <sys_update_name>sys_ui_view_19f83977835fba1077469cb6feaad372</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-05 06:50:54</sys_updated_on>
+        <title>Stellantis Brand</title>
+        <user/>
+    </sys_ui_view>
+</record_update>

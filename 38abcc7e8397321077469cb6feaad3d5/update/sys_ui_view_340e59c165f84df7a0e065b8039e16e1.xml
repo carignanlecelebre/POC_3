@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_view">
+    <sys_ui_view action="INSERT_OR_UPDATE">
+        <group/>
+        <hidden>false</hidden>
+        <name>demande_reparation_default</name>
+        <roles/>
+        <sys_class_name>sys_ui_view</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-01 20:29:24</sys_created_on>
+        <sys_id>340e59c165f84df7a0e065b8039e16e1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Demandes de Réparation - Vue par défaut</sys_name>
+        <sys_package display_value="Systme De Gestion de tickets" source="x_982322_systme_de">38abcc7e8397321077469cb6feaad3d5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Systme De Gestion de tickets">38abcc7e8397321077469cb6feaad3d5</sys_scope>
+        <sys_update_name>sys_ui_view_340e59c165f84df7a0e065b8039e16e1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-01 20:29:24</sys_updated_on>
+        <title>Demandes de Réparation - Vue par défaut</title>
+        <user/>
+    </sys_ui_view>
+</record_update>

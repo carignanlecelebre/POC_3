@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="8bed487e8397321077469cb6feaad319" extends="task" label="Demande de Réparation" max_length="40" name="x_982322_systme_de_demande_reparation" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Groupe d'Assignation" max_length="50" name="groupe_assignation" read_only="true" read_only_option="instance_configured" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Date de Fabrication" max_length="40" name="date_fabrication" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" label="File d'Assignation" max_length="50" name="file_assignation" read_only="true" read_only_option="instance_configured" type="string"/>
+        <element attributes="encode_utf8=false" label="Réparateur Agréé" max_length="32" name="reparateur_agree" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Modèle de Voiture" max_length="100" name="modele_voiture" type="string"/>
+        <element choice="3" label="Marque" mandatory="true" max_length="40" name="marque" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Autre" sequence="2" value="autre"/>
+                <element inactive_on_update="false" label="Peugeot" sequence="0" value="peugeot"/>
+                <element inactive_on_update="false" label="Citroën" sequence="1" value="citroen"/>
+            </choice>
+        </element>
+        <element choice="3" label="Type de Moteur" mandatory="true" max_length="40" name="moteur" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Moteur A" sequence="0" value="moteur_a"/>
+                <element inactive_on_update="false" label="Moteur B" sequence="1" value="moteur_b"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" display="true" label="VIN (Numéro d'identification du véhicule)" mandatory="true" max_length="17" name="vin" type="string"/>
+    </element>
+</database>

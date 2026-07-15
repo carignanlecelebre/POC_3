@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-05 20:58:55</sys_created_on>
+        <sys_id>ab0b740083ab3e1077469cb6feaad3bd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_982322_systme_de_sn_dealer_mgmt_markets.x_982322_systme_de.markets_user</sys_name>
+        <sys_package display_value="Systme De Gestion de tickets" source="x_982322_systme_de">38abcc7e8397321077469cb6feaad3d5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Systme De Gestion de tickets">38abcc7e8397321077469cb6feaad3d5</sys_scope>
+        <sys_security_acl display_value="x_982322_systme_de_sn_dealer_mgmt_markets">6f0b740083ab3e1077469cb6feaad3b1</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_ab0b740083ab3e1077469cb6feaad3bd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-05 20:58:55</sys_updated_on>
+        <sys_user_role display_value="x_982322_systme_de.markets_user" name="x_982322_systme_de.markets_user">74193088836b3e1077469cb6feaad33f</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
